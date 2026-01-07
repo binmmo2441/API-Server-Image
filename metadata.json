@@ -1,0 +1,6 @@
+
+{
+  "name": "API Ultra Intermediate Hub",
+  "description": "Sophisticated intermediate API server for Imagen 3.5 load balancing with concurrency control and real-time monitoring.",
+  "requestFramePermissions": []
+}
